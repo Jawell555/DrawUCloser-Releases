@@ -6,7 +6,7 @@
 
 # DrawUCloser
 
-**Private 1-on-1 hand-drawn doodles and photo sketches right on your partner's Android home screen.**
+**Share little hand-drawn notes and photo doodles right on your favorite person's Android home screen.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Jawell555/DrawUCloser-Releases?color=F96A22&label=Latest%20APK&style=for-the-badge)](https://github.com/Jawell555/DrawUCloser-Releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Jawell555/DrawUCloser-Releases/total?color=F6B0EA&labelColor=121212&style=for-the-badge)](https://github.com/Jawell555/DrawUCloser-Releases/releases)
@@ -31,11 +31,11 @@
 
 ## Highlights
 
-- **Live Android Home-Screen Widgets (`2x2`, `4x2`, `4x4`)** — Every doodle or photo sketch refreshes your partner's wallpaper automatically, with instant BigPicture notifications and gentle custom chime/pop sounds.
-- **Native Rust Sketch & Photo Canvas** — Smooth pressure-tapered ink, crayon, highlighter, eraser, and photo-doodle layering powered by a compact deterministic vector engine.
-- **Private 1-on-1 Duo & Memory Wall** — Pair with a 6-character code, react with emojis (`❤️ 😂 🥹 🔥 🫶 ✨`), drop quick comments, pin favorites to your widget, or delete your own sends anytime.
+- **Live Home-Screen Notes (`2x2`, `4x2`, `4x4`)** — Every sketch or photo note refreshes your partner's wallpaper automatically, with gentle custom chime and pop notifications.
+- **Smooth Ink, Crayon & Photo Sketching** — Draw with clean, blot-free ink, textured crayon, highlighter, eraser, or crisp opaque white ink right over your favorite photos.
+- **Shared Memory Wall & Reactions** — Pair with a 6-character code, react with emojis (`❤️ 😂 🥹 🔥 🫶 ✨`), leave sweet comments, save drawings straight to your gallery, or delete your own sends anytime.
 - **Morning & Midnight Sketchbook Themes** — Warm tactile paper UI in Light and Dark mode, with Google Sign-In or quick Guest mode and zero ads.
-- **Built-In Update Alerts** — Starting in `v1.1.0`, DrawUCloser automatically notifies you right on the Home Studio whenever a newer signed APK is published here.
+- **Built-In Update Alerts** — DrawUCloser quietly checks here for newer releases and lets you update in one tap.
 
 ---
 
